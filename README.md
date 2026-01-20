@@ -1,0 +1,2 @@
+# gozk
+Library for ZKTeco
